@@ -1,0 +1,4 @@
+# Optional: speech-to-text on your own laptop, no internet or key needed.
+# The first run downloads the Whisper model (about 480 MB for "small").
+-r requirements.txt
+faster-whisper>=1.0

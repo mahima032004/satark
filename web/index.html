@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="hi" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>सतर्क: कॉल पर धमकी? पहले सतर्क को सुनाइए</title>
+  <meta name="title-hi" content="सतर्क: कॉल पर धमकी? पहले सतर्क को सुनाइए" />
+  <meta name="title-en" content="Satark: a threatening call? Let Satark hear it first" />
+  <meta name="description" content="Satark (सतर्क) listens to a call recording or voice note in Hindi, Hinglish or English and tells you how risky it is, which lines are dangerous and why. Free and open source." />
+  <meta property="og:title" content="Satark: a threatening call? Let Satark hear it first" />
+  <meta property="og:description" content="Upload a recording or let Satark listen. It tells you how dangerous the call is, and why. Hindi, Hinglish and English." />
+  <meta property="og:image" content="img/og.png" />
+  <meta name="theme-color" content="#121110" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <script>document.documentElement.classList.remove("no-js");try{document.documentElement.lang=localStorage.getItem("satark_lang")||"hi"}catch(e){document.documentElement.lang="hi"}</script>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z" fill="currentColor"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></symbol>
+</defs></svg>
+
+<header class="top">
+  <div class="top-in">
+    <a class="mark" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30" /><span class="wm">सतर्क</span><span class="wm-en">Satark</span></a>
+    <nav class="nav">
+      <a href="#lines"><span data-lang="hi">खतरनाक बातें</span><span data-lang="en">Warning signs</span></a>
+      <a href="app.html#check"><span data-lang="hi">ऑडियो जांच</span><span data-lang="en">Audio check</span></a>
+      <a href="app.html#demo"><span data-lang="hi">डेमो कॉल</span><span data-lang="en">Demo calls</span></a>
+      <a href="privacy.html"><span data-lang="hi">प्राइवेसी</span><span data-lang="en">Privacy</span></a>
+    </nav>
+    <button class="lang-btn" data-lang-toggle>English</button>
+    <a class="btn" href="app.html#check"><span data-lang="hi">ऑडियो जांचें</span><span data-lang="en">Check audio</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>
+          <span data-lang="hi"><span class="w" style="--i:0">कॉल</span> <span class="w" style="--i:1">पर</span> <span class="w" style="--i:2">धमकी?</span><br><span class="w" style="--i:3">पैसे</span> <span class="w" style="--i:4">भेजने</span> <span class="w" style="--i:5">से</span> <span class="w" style="--i:6">पहले</span> <span class="w" style="--i:7"><em>सतर्क</em></span> <span class="w" style="--i:8">को</span> <span class="w" style="--i:9">सुनाइए।</span></span>
+          <span data-lang="en"><span class="w" style="--i:0">A</span> <span class="w" style="--i:1">threatening</span> <span class="w" style="--i:2">call?</span><br><span class="w" style="--i:3">Let</span> <span class="w" style="--i:4"><em>Satark</em></span> <span class="w" style="--i:5">hear</span> <span class="w" style="--i:6">it</span> <span class="w" style="--i:7">before</span> <span class="w" style="--i:8">you</span> <span class="w" style="--i:9">pay.</span></span>
+        </h1>
+        <p class="lead">
+          <span data-lang="hi">कॉल की रिकॉर्डिंग या वॉइस नोट डालिए, या फ़ोन का स्पीकर पास रखकर सुनाइए। सतर्क बताता है कि बात में कितना खतरा है, कौन-सी लाइन खतरनाक है, और क्यों।</span>
+          <span data-lang="en">Drop in a call recording or a voice note, or hold the phone's speaker close. Satark tells you how risky the conversation is, which lines are dangerous, and why.</span>
+        </p>
+        <div class="ctas">
+          <a class="btn" href="app.html#check"><svg><use href="#i-mic"/></svg><span data-lang="hi">ऑडियो जांचें</span><span data-lang="en">Check a recording</span></a>
+          <a class="btn line" href="app.html#demo"><svg><use href="#i-play"/></svg><span data-lang="hi">डेमो कॉल सुनें</span><span data-lang="en">Hear a demo call</span></a>
+        </div>
+        <p class="fine"><span data-lang="hi"><b>मुफ़्त</b> · हिंदी, हिंग्लिश और English · कुछ भी सेव नहीं होता</span><span data-lang="en"><b>Free</b> · Hindi, Hinglish and English · nothing is stored</span></p>
+      </div>
+
+      <figure class="photo">
+        <div class="mat"></div>
+        <div class="frame">
+          <img src="img/photos/hero.jpg" alt="" onerror="this.closest('figure').classList.add('nophoto')" />
+          <div class="alt"><span class="wave" data-bars="16"></span><q><span data-lang="hi">"मैं सीबीआई से बोल रहा हूँ, फ़ोन मत काटिए..."</span><span data-lang="en">"This is the CBI. Do not hang up..."</span></q></div>
+        </div>
+        <div class="listening"><span class="wave" data-bars="9"></span><span><span data-lang="hi">सतर्क सुन रहा है</span><span data-lang="en">Satark is listening</span></span></div>
+        <figcaption><b><span data-lang="hi">ऐसी कॉल किसी को भी, कहीं भी आ सकती है।</span><span data-lang="en">A call like this can reach anyone, anywhere.</span></b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ LINES THAT SHOULD STOP YOU ============ -->
+  <section class="sec" id="lines">
+    <div class="wrap">
+      <h2 class="reveal"><span data-lang="hi">ये बातें सुनते ही रुक जाइए।</span><span data-lang="en">Stop the moment you hear these.</span></h2>
+      <p class="intro reveal">
+        <span data-lang="hi">डिजिटल अरेस्ट जैसी ठगी में 2022 से मई 2026 तक ₹4,057.7 करोड़ गए। नंबर हर बार नया होता है, पर बातें वही रहती हैं। सतर्क इन्हीं बातों को पकड़ता है।</span>
+        <span data-lang="en">Digital-arrest style fraud took ₹4,057.7 crore between 2022 and May 2026. The number changes every time, the words do not. Satark listens for these words.</span>
+        <a href="https://www.newsbytesapp.com/news/science/india-s-digital-arrest-scam-causes-4-000cr-losses-in-3-years/story"><span data-lang="hi">(स्रोत: News18)</span><span data-lang="en">(Source: News18)</span></a>
+      </p>
+      <ol class="says">
+        <li class="say reveal">
+          <q><span data-lang="hi">मैं सीबीआई, पुलिस या कूरियर कंपनी से बोल रहा हूँ।</span><span data-lang="en">I'm calling from the CBI, the police or a courier company.</span></q>
+          <div class="side"><span class="tag mint"><span data-lang="hi">अधिकारी बनकर बात</span><span data-lang="en">Posing as an officer</span></span>
+          <p class="why"><span data-lang="hi">असली अधिकारी फ़ोन पर केस नहीं निपटाते। डर पैदा करने की ये पहली चाल है।</span><span data-lang="en">Real officers never settle cases on the phone. This is the first move to scare you.</span></p></div>
+        </li>
+        <li class="say reveal">
+          <q><span data-lang="hi">आपके नाम पर एफआईआर है, अभी गिरफ्तारी होगी।</span><span data-lang="en">There is an FIR in your name, you will be arrested now.</span></q>
+          <div class="side"><span class="tag peach"><span data-lang="hi">धमकी</span><span data-lang="en">Threat</span></span>
+          <p class="why"><span data-lang="hi">डर में इंसान सोचना बंद कर देता है। "डिजिटल अरेस्ट" नाम की कोई चीज़ होती ही नहीं।</span><span data-lang="en">Fear stops people thinking. There is no such thing as a "digital arrest".</span></p></div>
+        </li>
+        <li class="say reveal">
+          <q><span data-lang="hi">किसी को मत बताइए, और फ़ोन मत काटिए।</span><span data-lang="en">Don't tell anyone, and don't hang up.</span></q>
+          <div class="side"><span class="tag rose"><span data-lang="hi">गोपनीयता का दबाव</span><span data-lang="en">Pressure to stay silent</span></span>
+          <p class="why"><span data-lang="hi">ठग नहीं चाहता कि आप घरवालों से बात करें, क्योंकि वो उसे तुरंत पकड़ लेंगे।</span><span data-lang="en">The fraudster wants you away from family, because they would see through it at once.</span></p></div>
+        </li>
+        <li class="say reveal">
+          <q><span data-lang="hi">आपके फ़ोन पर जो ओटीपी आया है, वो बता दीजिए।</span><span data-lang="en">Tell me the OTP you just received.</span></q>
+          <div class="side"><span class="tag sky"><span data-lang="hi">ओटीपी की मांग</span><span data-lang="en">Asking for OTP</span></span>
+          <p class="why"><span data-lang="hi">ओटीपी से आपके खाते का दरवाज़ा खुलता है। कोई बैंक या कंपनी इसे फ़ोन पर नहीं मांगती।</span><span data-lang="en">An OTP opens your account. No bank or company asks for it on a call.</span></p></div>
+        </li>
+        <li class="say reveal">
+          <q><span data-lang="hi">ये ऐप डाउनलोड कीजिए, स्क्रीन शेयर कर दीजिए।</span><span data-lang="en">Download this app and share your screen.</span></q>
+          <div class="side"><span class="tag butter"><span data-lang="hi">रिमोट ऐप</span><span data-lang="en">Remote app</span></span>
+          <p class="why"><span data-lang="hi">AnyDesk जैसे ऐप से आपका फ़ोन पूरी तरह उनके हाथ में चला जाता है।</span><span data-lang="en">Apps like AnyDesk hand your whole phone to them.</span></p></div>
+        </li>
+        <li class="say reveal">
+          <q><span data-lang="hi">पैसे सेफ अकाउंट में डाल दीजिए, जांच के बाद वापस मिलेंगे।</span><span data-lang="en">Move the money to a safe account, you'll get it back after the check.</span></q>
+          <div class="side"><span class="tag sage"><span data-lang="hi">पैसे की मांग</span><span data-lang="en">Asking for money</span></span>
+          <p class="why"><span data-lang="hi">"सेफ अकाउंट" जैसा कुछ नहीं होता। एक बार गया पैसा वापस आना बहुत मुश्किल है।</span><span data-lang="en">There is no "safe account". Money that leaves is very hard to get back.</span></p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ THE TWO THINGS IT DOES ============ -->
+  <section class="sec" id="tools" style="padding-top:20px">
+    <div class="wrap">
+      <div class="feature">
+        <figure class="photo peach reveal">
+          <div class="mat"></div>
+          <div class="frame">
+            <img src="img/photos/listen.jpg" alt="" onerror="this.closest('figure').classList.add('nophoto')" />
+            <div class="alt"><span class="wave" data-bars="16"></span><q><span data-lang="hi">"आपका पार्सल कस्टम में पकड़ा गया है।"</span><span data-lang="en">"Your parcel has been seized at customs."</span></q></div>
+          </div>
+          <figcaption><b><span data-lang="hi">रिकॉर्डिंग, वॉइस नोट, या स्पीकर पर चलती कॉल।</span><span data-lang="en">A recording, a voice note, or a call on speaker.</span></b></figcaption>
+        </figure>
+        <div class="reveal" style="--d:.1s">
+          <span class="label peach"><span data-lang="hi">ऑडियो जांच</span><span data-lang="en">Audio check</span></span>
+          <h3><span data-lang="hi">रिकॉर्डिंग दीजिए। सतर्क बताएगा कितना खतरा है, और क्यों।</span><span data-lang="en">Give it a recording. Satark tells you how dangerous it is, and why.</span></h3>
+          <p class="body"><span data-lang="hi">MP3, WAV, M4A या WhatsApp का वॉइस नोट डालिए, या माइक दबाकर फ़ोन का स्पीकर पास में रखिए।</span><span data-lang="en">Add an MP3, WAV, M4A or a WhatsApp voice note, or press the mic and hold the phone's speaker close.</span></p>
+          <ul>
+            <li><span data-lang="hi">0 से 100 तक खतरे का नंबर</span><span data-lang="en">A danger score from 0 to 100</span></li>
+            <li><span data-lang="hi">कौन-सी लाइन खतरनाक है, और वो क्यों खतरनाक है</span><span data-lang="en">Which lines are dangerous, and why each one is</span></li>
+            <li><span data-lang="hi">अब क्या करें, और शिकायत के लिए तैयार टेक्स्ट</span><span data-lang="en">What to do now, with a ready complaint text</span></li>
+          </ul>
+          <a class="btn peach" href="app.html#check"><svg><use href="#i-mic"/></svg><span data-lang="hi">ऑडियो जांचें</span><span data-lang="en">Check audio</span></a>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <figure class="photo sky left reveal">
+          <div class="mat"></div>
+          <div class="frame">
+            <img src="img/photos/demo.jpg" alt="" onerror="this.closest('figure').classList.add('nophoto')" />
+            <div class="alt"><span class="wave" data-bars="16"></span><q><span data-lang="hi">"आपका सिम दो घंटे में बंद हो जाएगा।"</span><span data-lang="en">"Your SIM will be blocked in two hours."</span></q></div>
+          </div>
+          <figcaption><b><span data-lang="hi">देखिए, ठगी की बातचीत असल में कैसी होती है।</span><span data-lang="en">See what a scam call really sounds like.</span></b></figcaption>
+        </figure>
+        <div class="reveal" style="--d:.1s">
+          <span class="label sky"><span data-lang="hi">डेमो कॉल</span><span data-lang="en">Demo calls</span></span>
+          <h3><span data-lang="hi">असली ठगी की स्क्रिप्ट, एक फ़ोन कॉल की तरह।</span><span data-lang="en">Real scam scripts, played like a phone call.</span></h3>
+          <p class="body"><span data-lang="hi">भारत में रिपोर्ट हुई छह कॉल: डिजिटल अरेस्ट, सिम केवाईसी, बेटे की आवाज़ में इमरजेंसी, टास्क जॉब, और दो असली कॉल। सतर्क किस लाइन पर ठग को पकड़ता है, वो देखिए।</span><span data-lang="en">Six calls reported in India: digital arrest, SIM KYC, a fake son in trouble, a task job, and two genuine calls. Watch the exact line where Satark catches the fraud.</span></p>
+          <ul>
+            <li><span data-lang="hi">हिंदी या English में, आवाज़ के साथ</span><span data-lang="en">In Hindi or English, spoken aloud</span></li>
+            <li><span data-lang="hi">खतरा होते ही बोलकर चेतावनी</span><span data-lang="en">A spoken warning the moment it turns risky</span></li>
+            <li><span data-lang="hi">असली बैंक कॉल पर कोई गलत अलार्म नहीं</span><span data-lang="en">No false alarm on a genuine bank call</span></li>
+          </ul>
+          <a class="btn sky" href="app.html#demo"><svg><use href="#i-play"/></svg><span data-lang="hi">डेमो कॉल सुनें</span><span data-lang="en">Hear a demo call</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW ============ -->
+  <section class="sec" id="how" style="padding-top:40px">
+    <div class="wrap">
+      <h2 class="reveal"><span data-lang="hi">सतर्क अंदर क्या करता है।</span><span data-lang="en">What Satark does inside.</span></h2>
+      <div class="how">
+        <div class="reveal"><div class="num"><span data-lang="hi">१</span><span data-lang="en">1</span></div><h3><span data-lang="hi">सुनता है</span><span data-lang="en">Listens</span></h3>
+          <p><span data-lang="hi">रिकॉर्डिंग की आवाज़ को शब्दों में लिखता है, चाहे बात हिंदी, हिंग्लिश या English में हो।</span><span data-lang="en">Turns the recording into words, whether it is Hindi, Hinglish or English.</span></p></div>
+        <div class="reveal" style="--d:.12s"><div class="num"><span data-lang="hi">२</span><span data-lang="en">2</span></div><h3><span data-lang="hi">परखता है</span><span data-lang="en">Checks</span></h3>
+          <p><span data-lang="hi">हर लाइन को 990 से ज़्यादा ठगी वाले पैटर्न और 18,000 कॉल से सीखे मॉडल से जांचता है, और देखता है कि कौन-सी चालें साथ में आईं।</span><span data-lang="en">Checks every line against 990+ scam patterns and a model trained on 18,000 call snippets, and notices which tricks come together.</span></p></div>
+        <div class="reveal" style="--d:.24s"><div class="num"><span data-lang="hi">३</span><span data-lang="en">3</span></div><h3><span data-lang="hi">समझाता है</span><span data-lang="en">Explains</span></h3>
+          <p><span data-lang="hi">खतरे का नंबर, खतरनाक लाइनें, हर लाइन की वजह, और अब क्या करना है, सब साफ़ भाषा में।</span><span data-lang="en">The danger score, the risky lines, the reason for each, and what to do next, in plain words.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PASTEL BAND ============ -->
+  <section class="sec band">
+    <div class="wrap">
+      <div class="reveal">
+        <h2><span data-lang="hi">चार बातें, जो घर में सबको पता होनी चाहिए।</span><span data-lang="en">Four things everyone at home should know.</span></h2>
+        <ul class="rules">
+          <li><span data-lang="hi">पुलिस या सीबीआई कभी वीडियो कॉल पर गिरफ्तार नहीं करती।</span><span data-lang="en">Police or CBI never arrest anyone on a video call.</span></li>
+          <li><span data-lang="hi">बैंक, सिम या बिजली वाले कभी ओटीपी या पिन नहीं मांगते।</span><span data-lang="en">Banks, telecoms and power companies never ask for an OTP or PIN.</span></li>
+          <li><span data-lang="hi">"सेफ अकाउंट" जैसा कुछ नहीं होता।</span><span data-lang="en">There is no such thing as a "safe account".</span></li>
+          <li><span data-lang="hi">शक हो तो फ़ोन काटिए, और खुद जाने-पहचाने नंबर पर कॉल कीजिए।</span><span data-lang="en">When in doubt, hang up and call back on a number you already know.</span></li>
+        </ul>
+        <div class="helpline"><b>1930</b><span><span data-lang="hi">ठगी हो गई? तुरंत 1930 पर कॉल करें, या <a href="https://cybercrime.gov.in">cybercrime.gov.in</a> पर शिकायत करें।</span><span data-lang="en">Been cheated? Call 1930 right away, or file a complaint at <a href="https://cybercrime.gov.in">cybercrime.gov.in</a>.</span></span></div>
+      </div>
+      <figure class="photo reveal" style="--d:.15s">
+        <div class="mat"></div>
+        <div class="frame">
+          <img src="img/photos/family.jpg" alt="" onerror="this.closest('figure').classList.add('nophoto')" />
+          <div class="alt"><span class="wave" data-bars="16"></span><q><span data-lang="hi">"मम्मी, नया नंबर है, जल्दी पैसे भेजो।"</span><span data-lang="en">"Mum, it's my new number, send money fast."</span></q></div>
+        </div>
+        <figcaption><b><span data-lang="hi">घर के बड़ों को ये एक बार ज़रूर बताइए।</span><span data-lang="en">Tell the elders at home, at least once.</span></b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ END ============ -->
+  <section class="sec end">
+    <div class="wrap">
+      <h2 class="reveal"><span data-lang="hi">शक वाली कॉल आई है? अभी जांचिए।</span><span data-lang="en">Got a suspicious call? Check it now.</span></h2>
+      <div class="ctas reveal" style="--d:.1s">
+        <a class="btn" href="app.html#check"><svg><use href="#i-mic"/></svg><span data-lang="hi">ऑडियो जांचें</span><span data-lang="en">Check audio</span></a>
+        <a class="btn line" href="app.html#demo"><svg><use href="#i-play"/></svg><span data-lang="hi">डेमो कॉल सुनें</span><span data-lang="en">Hear a demo call</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="brand-col">
+      <a class="mark" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30" /><span class="wm">सतर्क</span><span class="wm-en">Satark</span></a>
+      <p class="about"><span data-lang="hi">कॉल की बातों से ठगी पहचानने वाला मुफ़्त, ओपन-सोर्स टूल। हिंदी, हिंग्लिश और English में।</span><span data-lang="en">A free, open-source tool that spots fraud from what is said on a call. Hindi, Hinglish and English.</span></p>
+    </div>
+    <div>
+      <h4><span data-lang="hi">पेज</span><span data-lang="en">Pages</span></h4>
+      <ul>
+        <li><a href="app.html#check"><span data-lang="hi">ऑडियो जांच</span><span data-lang="en">Audio check</span></a></li>
+        <li><a href="app.html#demo"><span data-lang="hi">डेमो कॉल</span><span data-lang="en">Demo calls</span></a></li>
+        <li><a href="privacy.html"><span data-lang="hi">प्राइवेसी पॉलिसी</span><span data-lang="en">Privacy policy</span></a></li>
+        <li><a href="terms.html"><span data-lang="hi">नियम और शर्तें</span><span data-lang="en">Terms and conditions</span></a></li>
+      </ul>
+    </div>
+    <div class="contact">
+      <h4><span data-lang="hi">संपर्क</span><span data-lang="en">Contact</span></h4>
+      <p class="who"><span data-lang="hi">बनाया:</span><span data-lang="en">Made by</span> <span class="hand"><span data-lang="hi">महिमा यादव</span><span data-lang="en">Mahima Yadav</span></span></p>
+      <p><span data-lang="hi">योगदान देना है, कोई सुझाव है या कोई दिक्कत आई? यहाँ लिखें:</span><span data-lang="en">Want to contribute, have a suggestion or found a problem? Write here:</span></p>
+      <p><a class="mail" href="mailto:mahimayadav6627@gmail.com">mahimayadav6627@gmail.com</a></p>
+      <p><a href="https://github.com/mahima032004">GitHub: mahima032004</a> · <a href="https://github.com/mahima032004/satark/issues"><span data-lang="hi">इश्यू खोलें</span><span data-lang="en">Open an issue</span></a></p>
+    </div>
+  </div>
+  <div class="foot-base"><div class="wrap">
+    <span>© 2026 <span data-lang="hi">सतर्क · MIT लाइसेंस के तहत ओपन सोर्स</span><span data-lang="en">Satark · Open source under the MIT License</span></span>
+    <span><span data-lang="hi">ठगी की शिकायत:</span><span data-lang="en">Report fraud:</span> <strong>1930</strong> · <a href="https://cybercrime.gov.in">cybercrime.gov.in</a></span>
+  </div></div>
+</footer>
+
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>

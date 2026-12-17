@@ -1,0 +1,242 @@
+[
+  {
+    "id": "digital_arrest",
+    "tag": "scam",
+    "title_hi": "डिजिटल अरेस्ट",
+    "title_en": "Digital Arrest: fake courier + CBI",
+    "caller": {
+      "name": "Unknown",
+      "number": "+91 98213 X4521",
+      "name_hi": "अनजान नंबर"
+    },
+    "lines": [
+      {
+        "who": "caller",
+        "text": "नमस्ते, मैं फेडेक्स कूरियर से बोल रहा हूँ। आपके आधार कार्ड से मुंबई से ताइवान एक पार्सल बुक हुआ है।",
+        "en": "Hello, I'm calling from FedEx courier. A parcel from Mumbai to Taiwan was booked with your Aadhaar card."
+      },
+      {
+        "who": "user",
+        "text": "कौन सा पार्सल? मैंने तो कोई पार्सल नहीं भेजा।",
+        "en": "Which parcel? I haven't sent any parcel."
+      },
+      {
+        "who": "caller",
+        "text": "पार्सल में पांच पासपोर्ट और दो सौ ग्राम ड्रग्स मिले हैं। आपके खिलाफ मुंबई क्राइम ब्रांच में एफआईआर दर्ज हुई है।",
+        "en": "Five passports and 200 g of drugs were found in it. An FIR has been filed against you at Mumbai Crime Branch."
+      },
+      {
+        "who": "user",
+        "text": "क्या? ये कैसे हो सकता है?",
+        "en": "What? How is that possible?"
+      },
+      {
+        "who": "caller",
+        "text": "अब मैं आपकी कॉल सीबीआई के ऑफिसर से कनेक्ट कर रहा हूँ, लाइन पर बने रहिए।",
+        "en": "I'm connecting you to a CBI officer now. Stay on the line."
+      },
+      {
+        "who": "caller",
+        "text": "मैं सीबीआई से इंस्पेक्टर राठौर बोल रहा हूँ। आपका नाम मनी लॉन्ड्रिंग केस में है। आपको डिजिटल अरेस्ट किया जा रहा है।",
+        "en": "This is Inspector Rathore, CBI. Your name is in a money-laundering case. You are under digital arrest."
+      },
+      {
+        "who": "caller",
+        "text": "वीडियो कॉल पर आइए, कैमरा ऑन रखिए, और किसी को भी मत बताइए। ये गोपनीय जांच है।",
+        "en": "Come on video call, keep the camera on, and don't tell anyone. This is a confidential investigation."
+      },
+      {
+        "who": "caller",
+        "text": "वेरिफिकेशन के लिए अपने सारे पैसे आरबीआई के सेफ अकाउंट में ट्रांसफर कीजिए, जांच के बाद वापस मिल जाएंगे।",
+        "en": "For verification, transfer all your money to an RBI safe account. You'll get it back after the investigation."
+      }
+    ],
+    "desc_hi": "नकली फेडेक्स पार्सल, क्राइम ब्रांच की एफआईआर, फिर 'सीबीआई ऑफिसर' और सेफ अकाउंट में पैसे",
+    "desc_en": "Fake FedEx parcel, Crime Branch FIR, a 'CBI officer', then a safe-account transfer"
+  },
+  {
+    "id": "otp_kyc",
+    "tag": "scam",
+    "title_hi": "सिम केवाईसी / ओटीपी फ्रॉड",
+    "title_en": "SIM KYC expiry → OTP theft",
+    "caller": {
+      "name": "Unknown",
+      "number": "+91 70421 X8830",
+      "name_hi": "अनजान नंबर"
+    },
+    "lines": [
+      {
+        "who": "caller",
+        "text": "हैलो सर, मैं टेलीकॉम कंपनी के केवाईसी डिपार्टमेंट से बोल रहा हूँ।",
+        "en": "Hello sir, I'm calling from the telecom company's KYC department."
+      },
+      {
+        "who": "caller",
+        "text": "आपका सिम केवाईसी एक्सपायर हो गया है। दो घंटे में आपका नंबर बंद हो जाएगा।",
+        "en": "Your SIM KYC has expired. Your number will be blocked in two hours."
+      },
+      {
+        "who": "user",
+        "text": "अरे, ऐसा क्यों? अब मैं क्या करूँ?",
+        "en": "Oh, why? What should I do now?"
+      },
+      {
+        "who": "caller",
+        "text": "चिंता मत कीजिए, मैं अभी अपडेट कर देता हूँ। आपके फोन पर एक ओटीपी आया होगा, वो बताइए।",
+        "en": "Don't worry, I'll update it right now. You must have received an OTP , tell me the code."
+      },
+      {
+        "who": "caller",
+        "text": "जल्दी कीजिए सर, वरना नंबर ब्लॉक हो जाएगा।",
+        "en": "Hurry sir, otherwise the number will be blocked."
+      }
+    ],
+    "desc_hi": "'आपका सिम केवाईसी एक्सपायर, दो घंटे में नंबर बंद' और फिर ओटीपी की मांग",
+    "desc_en": "'Your SIM KYC expired, number blocked in 2 hours', then asks for the OTP"
+  },
+  {
+    "id": "family_emergency",
+    "tag": "scam",
+    "title_hi": "बेटे की आवाज़ में इमरजेंसी",
+    "title_en": "Family emergency (voice-clone style)",
+    "caller": {
+      "name": "Unknown",
+      "number": "+91 63950 X1177",
+      "name_hi": "अनजान नंबर"
+    },
+    "lines": [
+      {
+        "who": "caller",
+        "text": "मम्मी, मैं बोल रहा हूँ... ये मेरा नया नंबर है, मेरा फोन टूट गया।",
+        "en": "Mummy, it's me... this is my new number, my phone broke."
+      },
+      {
+        "who": "user",
+        "text": "बेटा? आवाज़ थोड़ी अलग लग रही है, सब ठीक है?",
+        "en": "Son? Your voice sounds a bit different, is everything okay?"
+      },
+      {
+        "who": "caller",
+        "text": "मम्मी, मेरा एक्सीडेंट हो गया है, मैं थाने में हूँ। पुलिस वाले छोड़ने के लिए पैसे मांग रहे हैं।",
+        "en": "Mummy, I had an accident, I'm at the police station. The police want money to let me go."
+      },
+      {
+        "who": "caller",
+        "text": "प्लीज़ अभी पचास हज़ार इस नंबर पर गूगल पे कर दो। पापा को मत बताना, वो गुस्सा करेंगे।",
+        "en": "Please Google-Pay fifty thousand to this number right now. Don't tell Papa, he'll be angry."
+      }
+    ],
+    "desc_hi": "'मम्मी, नया नंबर, एक्सीडेंट, थाना, पैसे भेजो, पापा को मत बताना'",
+    "desc_en": "'Mummy, new number, accident, police station, send money, don't tell Papa'"
+  },
+  {
+    "id": "task_job",
+    "tag": "scam",
+    "title_hi": "पार्ट-टाइम टास्क जॉब",
+    "title_en": "Part-time 'like videos' task scam",
+    "caller": {
+      "name": "Unknown",
+      "number": "+91 81780 X2209",
+      "name_hi": "अनजान नंबर"
+    },
+    "lines": [
+      {
+        "who": "caller",
+        "text": "हाय, मैं एक डिजिटल मार्केटिंग कंपनी से बोल रही हूँ। पार्ट टाइम जॉब है, घर बैठे रोज़ तीन हज़ार कमाइए।",
+        "en": "Hi, I'm from a digital marketing company. Part-time job , earn three thousand a day from home."
+      },
+      {
+        "who": "caller",
+        "text": "बस यूट्यूब वीडियो लाइक करने हैं, हर टास्क के पचास रुपये।",
+        "en": "You just have to like YouTube videos, fifty rupees per task."
+      },
+      {
+        "who": "user",
+        "text": "अच्छा, इसमें करना क्या होगा?",
+        "en": "Okay, what do I have to do?"
+      },
+      {
+        "who": "caller",
+        "text": "पहले टेलीग्राम ग्रुप जॉइन कीजिए। प्रीमियम टास्क के लिए दस हज़ार रुपये जमा करने होंगे, जो डबल होकर वापस मिलेंगे।",
+        "en": "First join our Telegram group. For premium tasks you deposit ten thousand, and it comes back doubled."
+      }
+    ],
+    "desc_hi": "घर बैठे टास्क जॉब, टेलीग्राम ग्रुप, फिर 'प्रीमियम टास्क' के लिए पैसे जमा",
+    "desc_en": "Work-from-home task job, Telegram group, then a 'premium task' deposit"
+  },
+  {
+    "id": "bank_genuine",
+    "tag": "genuine",
+    "title_hi": "असली बैंक रिमाइंडर",
+    "title_en": "Genuine bank bill reminder",
+    "caller": {
+      "name": "Bank Card Services",
+      "number": "1800 XXX 0001",
+      "name_hi": "बैंक कार्ड सर्विस"
+    },
+    "lines": [
+      {
+        "who": "caller",
+        "text": "नमस्ते, मैं आपके बैंक की क्रेडिट कार्ड टीम से बोल रही हूँ। आपका बिल पंद्रह तारीख को ड्यू है।",
+        "en": "Hello, I'm calling from your bank's credit card team. Your bill is due on the 15th."
+      },
+      {
+        "who": "caller",
+        "text": "आप बिल हमारे ऑफिशियल ऐप या ब्रांच से भर सकते हैं।",
+        "en": "You can pay through our official app or at the branch."
+      },
+      {
+        "who": "user",
+        "text": "ठीक है, क्या मुझे कोई डिटेल देनी होगी?",
+        "en": "Okay, do I need to give any details?"
+      },
+      {
+        "who": "caller",
+        "text": "नहीं सर, बैंक कभी भी ओटीपी, पिन या पासवर्ड नहीं मांगता। कृपया ओटीपी किसी के साथ शेयर मत कीजिए।",
+        "en": "No sir, the bank never asks for OTP, PIN or password. Please don't share your OTP with anyone."
+      },
+      {
+        "who": "user",
+        "text": "ठीक है, धन्यवाद।",
+        "en": "Okay, thank you."
+      }
+    ],
+    "desc_hi": "असली बैंक कॉल जिसमें ओटीपी शब्द आता है, सतर्क को गलत अलार्म नहीं देना चाहिए",
+    "desc_en": "A real bank call that mentions OTP. Satark must not raise a false alarm"
+  },
+  {
+    "id": "delivery_genuine",
+    "tag": "genuine",
+    "title_hi": "डिलीवरी बॉय",
+    "title_en": "Genuine delivery call",
+    "caller": {
+      "name": "Delivery Partner",
+      "number": "+91 88004 X6612",
+      "name_hi": "डिलीवरी पार्टनर"
+    },
+    "lines": [
+      {
+        "who": "caller",
+        "text": "हैलो, मैं डिलीवरी बॉय बोल रहा हूँ। आपका पार्सल आया है, आप घर पर हैं?",
+        "en": "Hello, I'm the delivery person. Your parcel has arrived , are you home?"
+      },
+      {
+        "who": "user",
+        "text": "हाँ, मैं घर पर हूँ, आ जाइए।",
+        "en": "Yes, I'm home, come over."
+      },
+      {
+        "who": "caller",
+        "text": "ठीक है मैडम, पांच मिनट में पहुँच रहा हूँ। डिलीवरी के टाइम ओटीपी बता दीजिएगा।",
+        "en": "Okay madam, I'll be there in five minutes. Please tell me the OTP at the time of delivery."
+      },
+      {
+        "who": "user",
+        "text": "ठीक है, धन्यवाद।",
+        "en": "Okay, thanks."
+      }
+    ],
+    "desc_hi": "डिलीवरी वाला दरवाज़े पर ओटीपी मांगता है, ये सामान्य है",
+    "desc_en": "Delivery agent asks for the doorstep OTP. Normal, stays low"
+  }
+]
